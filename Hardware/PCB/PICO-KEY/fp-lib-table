@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "PICO-KEY") (type "KiCad") (uri "C:/Users/myrim/Documents/GitHub/PICO-KEY/Hardware/PCB/symbols & footprints/footprints.pretty") (options "") (descr ""))
+)
