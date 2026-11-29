@@ -7,7 +7,7 @@ total_time: "18h"
 ---
 
 
-# Entry 1, 11/11/26, (3 hours)
+# Entry 1, 11/11/26
 
 
 ## Why?
@@ -29,7 +29,10 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 <img src="./images/image-0.png" alt="Alt Text" width="500">
 
 
-# Entry 2, 11/12/26, (2 hours)
+** Time spent: 3h** 
+
+
+# Entry 2, 11/12/26
 
 
 ## Progress
@@ -50,7 +53,10 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 - Continue adding to schematic 
 
 
-# Entry 3, 11/13/26, (2 hours)
+** Time spent: 2h** 
+
+
+# Entry 3, 11/13/26
 
 
 ## Progress
@@ -71,7 +77,10 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 - Add status LEDs
 
 
-# Entry 4, 11/14/26, (3 hours)
+** Time spent: 2h** 
+
+
+# Entry 4, 11/14/26
 
 
 ## Progress
@@ -95,7 +104,10 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 - Skipping GPIO headers and External Flash because they are not nescesary for this design
 
 
-# Entry 5, 11/15/26, (1.5 hours)
+** Time spent: 3h** 
+
+
+# Entry 5, 11/15/26
 
 
 ## Progress
@@ -116,7 +128,10 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 - Begin PCB layout / Design
 
 
-# Entry 6, 11/16/26, (.5 hours)
+** Time spent: 1.5h** 
+
+
+# Entry 6, 11/16/26
 
 
 ## Progress
@@ -135,7 +150,10 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 - Review Schematic
 
 
-# Entry 7, 11/21/26, (4 hours)
+** Time spent: 0.5h** 
+
+
+# Entry 7, 11/21/26
 
 
 ## Progress
@@ -161,7 +179,10 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 - Get ready to submit for review
 
 
-# Entry 8, 11/28/26, (2 hours)
+** Time spent: 4h** 
+
+
+# Entry 8, 11/28/26
 
 
 ## Progress
@@ -181,3 +202,6 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 
 - Push project to Github
 - Submit for design review and get my design manufactured
+
+
+** Time spent: 2h** 
