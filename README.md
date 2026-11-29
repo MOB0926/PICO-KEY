@@ -23,3 +23,7 @@ I made this as a fun project and solution to the constant requirement of website
 
 ## DISCLAIMER
 This key is intended as a fast method of signing into non-sensitive accounts. This key is NOT to be used for sensative info like Bank Accounts because the physical security of the key is limited, so if missplaced accounts may be compromised.
+
+
+## 3-Model
+Onshape: [PICO-KEY](https://cad.onshape.com/documents/fc3b99cb5d8eafd2afb3aaa5/w/67da2af017c64b1f109c5a27/e/dcdeeea7c73fd4b80fae9ce2?renderMode=0&uiState=6b0bb50ac88902c41be91680)
