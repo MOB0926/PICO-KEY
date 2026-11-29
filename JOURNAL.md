@@ -1,3 +1,12 @@
+---
+title: PICO-KEY
+github: [Repo](https://github.com/MOB0926/PICO-KEY)
+description: This is my custom physical 2FA authentication key. It is powered by an RP2354 running [PICO FIDO](https://www.picokeys.com/pico-fido/)
+created_at: "2026-11-11"
+total_time: "18h"
+---
+
+
 # Entry 1, 11/11/26, (3 hours)
 
 
