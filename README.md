@@ -2,6 +2,21 @@
 This is my custom physical 2FA authentication key. It is powered by an RP2354 running [PICO FIDO](https://www.picokeys.com/pico-fido/)
 
 
+<img src="./images/image-10.png" alt="Alt Text" width="500">
+
+
+<img src="./images/image-11.png" alt="Alt Text" width="500">
+
+
+<img src="./images/image-12.png" alt="Alt Text" width="500">
+
+
+<img src="./images/image-13.png" alt="Alt Text" width="500">
+
+
+<img src="./images/image-14.png" alt="Alt Text" width="500">
+
+
 ## Idea
 I made this as a fun project and solution to the constant requirement of websites to create accounts and sign in. Instead of simply using the same password for every site or having to track down a complex password created by my browser. Now I can add a 2FA key that I can carry with me everywhere and connect to any of my devices.
 

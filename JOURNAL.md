@@ -200,8 +200,32 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 ## What's Next
 
 
-- Push project to Github
-- Submit for design review and get my design manufactured
+- Design Case
+- Comit and Push project to Github
 
 
 ** Time spent: 2h** 
+
+
+# Entry 9, 11/28/26
+
+
+## Progress
+
+
+- Fixed all DRC Errors and Warnings (except the ones for the USB-C footprint because I can't do anything about that)
+
+
+<img src="./images/image-13.png" alt="Alt Text" width="500">
+
+
+<img src="./images/image-14.png" alt="Alt Text" width="500">
+
+
+## What's Next
+
+
+- Submit for design review and get my design manufactured
+
+
+** Time spent: 3h** 

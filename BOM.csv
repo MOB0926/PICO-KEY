@@ -1,0 +1,11 @@
+PART,qty,$ per,$ total,Seller,Link
+PCB,5,,$4.10,JLCPCB,
+Stencil,1,$7.22,$7.22,JLCPCB,
+RP2354,5,$1.2638 ,$6.32,LCSC,https://www.lcsc.com/product-detail/C41378174.html
+USB-C,5,$0.2744 ,$1.37 ,LCSC,https://www.lcsc.com/product-detail/C3148224.html
+Passives,600,,$3.95,LCSC,
+PLA Filament,,,,Owned,
+Shipping,1,,$25.72,JLCPCB,
+Shipping,1,,$9.04,LCSC,
+,,,,,
+Total,,,$57.72,,
