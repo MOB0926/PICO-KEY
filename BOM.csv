@@ -1,11 +1,26 @@
 PART,qty,$ per,$ total,Seller,Link
-PCB,5,,$4.10,JLCPCB,https://www.jlcpcb.com
-Stencil,1,$7.22,$7.22,JLCPCB,https://www.jlcpcb.com
+PCB,5,$0.82,$4.10,JLCPCB,https://cart.jlcpcb.com/shopcart/cart/
+Stencil,1,$7.22,$7.22,JLCPCB,https://cart.jlcpcb.com/shopcart/cart/
 RP2354,5,$1.2638 ,$6.32,LCSC,https://www.lcsc.com/product-detail/C41378174.html
-USB-C,5,$0.2744 ,$1.37 ,LCSC,https://www.lcsc.com/product-detail/C3148224.html
-Passives,600,,$3.95,LCSC,https://www.lcsc.com
-PLA Filament,,,,Owned,https://overture3d.com/products/overture-pla?variant=42105027166462
-Shipping,1,,$25.72,JLCPCB,https://www.jlcpcb.com
-Shipping,1,,$9.04,LCSC,https://www.lcsc.com
+USB-C,5,$0.2744 ,$1.37,LCSC,https://www.lcsc.com/product-detail/C3148224.html
+5.1k R 0603,10,$0.0741,$0.74,LCSC,https://www.lcsc.com/product-detail/C191166.html
+27Ω R 0603,100,$0.0013,$0.13,LCSC,https://www.lcsc.com/product-detail/C2907136.html
+5V-3.3V LDO,5,$0.0764,$0.38,LCSC,https://www.lcsc.com/product-detail/C22365427.html
+10uF C 0603,20,$0.0104,$0.21,LCSC,https://www.lcsc.com/product-detail/C1691.html
+100nF C 0603,20,$0.0069,$0.14,LCSC,https://www.lcsc.com/product-detail/C66501.html
+LED 0603,20,$0.0217,$0.43,LCSC,https://www.lcsc.com/product-detail/C52195110.html
+220Ω R 0603,100,$0.0013,$0.13,LCSC,https://www.lcsc.com/product-detail/C2907127.html
+3.3uH L,5,$0.0315,$0.16,LCSC,https://www.lcsc.com/product-detail/C48945069.html
+33Ω R 0603,100,$0.0014,$0.14,LCSC,https://www.lcsc.com/product-detail/C2907154.html
+4.7uF C 0603,10,$0.0171,$0.17,LCSC,https://www.lcsc.com/product-detail/C19666.html
+Crystal 12MHz,10,$0.0707,$0.71,LCSC,https://www.lcsc.com/product-detail/C7294549.html
+15pF C 0603,100,$0.0031,$0.31,LCSC,https://www.lcsc.com/product-detail/C107037.html
+1kΩ R 0603,100,$0.0015,$0.15,LCSC,https://www.lcsc.com/product-detail/C2907002.html
+PLA Filament,,$0.00,$0.00,Owned,https://overture3d.com/products/overture-pla?variant=42105027166462
+Shipping,1,$25.72,$25.72,JLCPCB,https://www.jlcpcb.com
+Shipping,1,$9.04,$9.04,LCSC,https://www.lcsc.com
 ,,,,,
-Total,,,$57.72,,
+Total,,,$57.57,,
+,,,,,
+,,,,,
+,,,,,
