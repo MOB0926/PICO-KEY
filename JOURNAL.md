@@ -229,3 +229,28 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 
 
 ** Time spent: 3h** 
+
+
+# Entry 10, 12/5/26
+
+
+## Progress
+
+
+- Recieved design changes request after submiting so there are a few things I needed to adjust.
+- 1. Reviewer sugested closer or smaller decoupling caps. 
+    - I placed the caps as close as possible originally and I hesitate to go smaller as this would be my first smd hand-soldering experience so I doubt my ability to even see a smaller than 0603 cap much less grab.
+- 2. Reviewer sugested placing the crystal oscilator closer to the MCU and matching trace lengths
+    - I matched the trace length to about 6.3mm each side (not exact). I have previously designed a 2040 board and placed the crystal at about the same distance with 100% not same length traces and it worked fine so I think it will be fine for this case as well. I also moved any traces going under the crystal and traces, leaving only the GND plane to limit any interfierance. Plus the recomended minimal design from RPI is way spaced out, so Im not woried about that.
+- 3. USB Data pair routing not the best + Vias not recomended + Impedance check
+    - I checked the JLCPCB impedance calculator and got a width of about half a milimeter so I updated my traces to that where I could with teardropping to where it had to shrink down. The lengths are close enough within 0.05mm so that will be fine. As for the vias, there is nothing I can do about that. The type of UBS connector I am using place the Data lines on both sides as UBS-C is reverseable and I need to have a pair of vias to connect them.
+- 4. Cost saving: Stencil too large + over min quantity for some components
+    - I did not even know it was possible to make a smaller stencill (first time) but I changed it to custom and made it 50 x 50 to fit my design + some extra and it cut 4 dollars so that is GREAT. (also found a coupon making it free so 3.10 dollars less)
+    - I orriginally planed to build all 5 but as that appers to not be allowed so I will only set the min quantity in the LCSC cart and then I can order parts for the rest of the PCB's later with my own funds (actually works out bc ive been meaning to order some other components) cut out another 5 dollars
+    - Shipping: The size of the stencil was legitamitely the only reason the shipping was so much. Went down about 13 dollars
+    - Savings: about 26 dollars (thnx @Vox for the tips)
+- 5. README additional info
+    - I added some more info about the board and its design to the README. I plan to add more befor the build review since I will actually be able to test it and have more info to add. But for now I think this is good.
+
+
+** Time spent: 3h** 

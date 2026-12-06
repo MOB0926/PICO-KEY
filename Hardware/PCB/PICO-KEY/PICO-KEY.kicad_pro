@@ -116,14 +116,6 @@
         [
           "starved_thermal|182220000|57620000|343b0519-4aaf-40e6-ac7b-4dc025ff10e0|c6d64bcf-9d15-44f3-819f-a099769b79ef|F.Cu",
           ""
-        ],
-        [
-          "unconnected_items|179340000|64870000|F.Cu|4|5538f695-e7e0-497c-a23f-7739bcae8bb4|4926037e-b5b9-46ee-a6d8-36fead1272c1",
-          ""
-        ],
-        [
-          "unconnected_items|180810000|64870000|F.Cu|4|03b1d8f1-0256-4d46-b294-71c0f839b769|3ceb4643-b1c0-448c-8535-e70f98d4bdff",
-          ""
         ]
       ],
       "meta": {
@@ -219,7 +211,7 @@
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
-          "td_ontrackend": false,
+          "td_ontrackend": true,
           "td_onvia": true
         }
       ],
