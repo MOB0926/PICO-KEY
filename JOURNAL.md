@@ -253,4 +253,7 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
     - I added some more info about the board and its design to the README. I plan to add more befor the build review since I will actually be able to test it and have more info to add. But for now I think this is good.
 
 
+<img src="./images/image-15.png" alt="Alt Text" width="500">
+
+
 ** Time spent: 3h** 

@@ -5,7 +5,7 @@ This is my custom physical 2FA authentication key. It is powered by an RP2354 ru
 <img src="./images/image-10.png" alt="Alt Text" width="500">
 
 
-<img src="./images/image-11.png" alt="Alt Text" width="500">
+<img src="./images/image-15.png" alt="Alt Text" width="500">
 
 
 <img src="./images/image-12.png" alt="Alt Text" width="500">
