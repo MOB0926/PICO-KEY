@@ -257,3 +257,35 @@ The plan is to bassically make an as bare bones as possible Raspberry Pi Pico 2.
 
 
 ** Time spent: 3h** 
+
+
+# Entry 11, 12/10/26
+
+
+## Progress
+
+
+- Recieved design changes request again after submiting so there are a few things I needed to adjust.
+- 1. Reviewer suggested stitching vias to keep GND planes connected
+    - This is my first time Via stitching so I went light on it so I dont run into any manufacturing problems. I placed them where there was just empty space around the board or any copper pour islands that could use a better connection between the front and back plane.
+- 2. Reviewer asked for Firmware
+    - I don't know if I clarified this at any point, but this board does not require any custom Firmware. It should natively be supported by the [Pico Fido](https://github.com/polhenarejos/pico-fido) project. I will of course test its functionality once I build it, and add any firmware if needed. But for now this project does not need any.
+- 3. SilkScreen (Not change request - Just for fun)
+    - I made all the passives designators silkscreen layer, to make it easier to build this later on.
+    - I made a logo to add to my board. It's a key but the handle part is the Raspberry Pi logo.
+        - No its not AI Generated. I took two PNGs off of google, overlayed them in google slides, screenshoted it, then inputed that screenshot into the KiCad image converter tool, like a normal person.
+- 4. README Update
+    - I updated the pictures in the README, and moved them around because I just had them all at the top and that made no sense.
+
+### Board
+<img src="./images/image-16.png" alt="Alt Text" width="500">
+
+
+### Key
+<img src="./images/image-19.png" alt="Alt Text" width="500">
+<img src="./images/image-18.png" alt="Alt Text" width="500">
+<img src="./images/image-20.png" alt="Alt Text" width="500">
+<img src="./images/image-17.png" alt="Alt Text" width="500">
+
+
+** Time spent: 1h** 

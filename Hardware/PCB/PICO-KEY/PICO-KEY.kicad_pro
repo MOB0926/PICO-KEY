@@ -116,6 +116,14 @@
         [
           "starved_thermal|182220000|57620000|343b0519-4aaf-40e6-ac7b-4dc025ff10e0|c6d64bcf-9d15-44f3-819f-a099769b79ef|F.Cu",
           ""
+        ],
+        [
+          "unconnected_items|179340000|64870000|F.Cu|4|cf102656-d1b0-41bb-8335-9404bbd14cce|fe7f0ccb-e27f-430f-9fff-fc5b1f94292e",
+          ""
+        ],
+        [
+          "unconnected_items|180810000|64870000|F.Cu|4|03b1d8f1-0256-4d46-b294-71c0f839b769|3676eb8a-163f-4d3d-af07-d51011e73364",
+          ""
         ]
       ],
       "meta": {
