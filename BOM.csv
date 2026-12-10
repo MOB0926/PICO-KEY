@@ -17,8 +17,8 @@ Crystal 12MHz,10,$0.0707,$0.71,LCSC,https://www.lcsc.com/product-detail/C7294549
 15pF C 0603,100,$0.0031,$0.31,LCSC,https://www.lcsc.com/product-detail/C107037.html
 1kΩ R 0603,100,$0.0015,$0.15,LCSC,https://www.lcsc.com/product-detail/C2907002.html
 PLA Filament,,$0.00,$0.00,Owned,https://overture3d.com/products/overture-pla?variant=42105027166462
-Shipping,1,$25.72,$11.48,JLCPCB,https://www.jlcpcb.com
-Shipping,1,$9.04,$9.15,LCSC,https://www.lcsc.com
+Shipping,1,,$12.22,JLCPCB,https://www.jlcpcb.com
+Shipping,1,,$12.15,LCSC,https://www.lcsc.com
 ,,,,,
 Total,,,$31.16,,
 ,,,,,
